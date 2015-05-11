@@ -1,6 +1,9 @@
 The email does not use `#` character. Everything after `#` should be understood as comment.
-Source Account number: 000000-2611208846/1100
-Destination Account number: 000000-3611208847/7500
+
+**Source Account number**: 000000-2611208846/1100
+
+**Destination Account number**: 000000-3611208847/7500
+
 
     Vazeny klient,
 
